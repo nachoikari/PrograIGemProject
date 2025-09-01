@@ -1,0 +1,10 @@
+/build/
+/*.o
+/*.obj
+/*.out
+/*.exe
+.vscode/ipch/
+.vscode/*.db
+.vscode/*.log
+.DS_Store
+Thumbs.db
